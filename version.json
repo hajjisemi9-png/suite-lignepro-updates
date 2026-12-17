@@ -1,0 +1,15 @@
+{
+    "packages":  {
+                     "PDS":  {
+                                 "sha256":  "fcddab72903ab079b38715c2271c0e7deda89473a540b45f2721b532c35ad150",
+                                 "url":  "https://github.com/hajjisemi9-png/suite-lignepro-updates/releases/download/v2.3.0/SuiteLignePro_PDS_v2.3.0.zip"
+                             },
+                     "PDV":  {
+                                 "sha256":  "9d718adfa34f9cfbc80fcd67b80232e6ce84bac9c2f011bffadb5e524fccfe89",
+                                 "url":  "https://github.com/hajjisemi9-png/suite-lignepro-updates/releases/download/v2.3.0/SuiteLignePro_PDV_v2.3.0.zip"
+                             }
+                 },
+    "version":  "2.3.0",
+    "releasedAt":  "2026-12-17",
+    "notes":  "Suite LignePro POSA-Net PDS/PDV v2.3.0"
+}
