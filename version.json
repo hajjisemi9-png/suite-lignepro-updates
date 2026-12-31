@@ -1,15 +1,15 @@
 {
     "packages":  {
                      "PDS":  {
-                                 "sha256":  "ef57fa8120c1638c86fe7198aec6e52e364a80123e138cef1a7bcd4fd82a5654",
-                                 "url":  "https://github.com/hajjisemi9-png/suite-lignepro-updates/releases/download/v2.4.3/SuiteLignePro_PDS_v2.4.3.zip"
+                                 "sha256":  "d1a5fb524d3ab89e05e3300569e3415a00bb161303e07d025e87c26646625c47",
+                                 "url":  "https://github.com/hajjisemi9-png/suite-lignepro-updates/releases/download/v2.4.4/SuiteLignePro_PDS_v2.4.4.zip"
                              },
                      "PDV":  {
-                                 "sha256":  "d44c5a1737d980dd9c4548f79af9db9441fa5f5469313de2b1786e5175284998",
-                                 "url":  "https://github.com/hajjisemi9-png/suite-lignepro-updates/releases/download/v2.4.3/SuiteLignePro_PDV_v2.4.3.zip"
+                                 "sha256":  "a6bbb486eecefa971c5abd527238b51310444e58a7cc20d343df324cdacdf496",
+                                 "url":  "https://github.com/hajjisemi9-png/suite-lignepro-updates/releases/download/v2.4.4/SuiteLignePro_PDV_v2.4.4.zip"
                              }
                  },
-    "version":  "2.4.3",
-    "releasedAt":  "2026-12-29",
-    "notes":  "Suite LignePro POSA-Net PDS/PDV v2.4.3"
+    "version":  "2.4.4",
+    "releasedAt":  "2026-12-31",
+    "notes":  "Suite LignePro POSA-Net PDS/PDV v2.4.4"
 }
